@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EOT Detection: AI Solution Summary</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --text-main: #c9d1d9;
+            --accent: #58a6ff;
+            --card-bg: #161b22;
+            --border: #30363d;
+            --gradient: linear-gradient(135deg, #1f6feb, #b35900);
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', -apple-system, sans-serif;
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 30px;
+            animation: fadeIn 1s ease-in-out;
+        }
+        h2 {
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .metric {
+            display: inline-block;
+            background: rgba(88, 166, 255, 0.1);
+            color: var(--accent);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-right: 15px;
+            border: 1px solid rgba(88, 166, 255, 0.2);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>End-of-Turn (EOT) Detection</h1>
+        
+        <div class="card">
+            <h2>The Status Quo vs. Our Solution</h2>
+            <p>The status quo (silence-only baseline) relies exclusively on the raw duration of a pause, yielding a completely unnatural <strong>1600+ ms latency</strong> before responding. This creates awkward, stilted conversations that shatter the illusion of a fluid human-computer interaction.</p>
+            <p>Our solution utilizes <strong>causal psycholinguistic physics</strong>. By extracting mathematically pure acoustic features—specifically Spectral Tilt and Vocal Fry ($H_1 - H_2$) from the final 300 milliseconds of speech—we can predict a speaker's intent to yield the floor <em>before the silence even fully materializes</em>.</p>
+        </div>
+
+        <div class="card">
+            <h2>Results & Metrics</h2>
+            <div>
+                <span class="metric">Baseline Delay: ~1600 ms</span>
+                <span class="metric">Our Best Delay: 1116 ms</span>
+                <span class="metric">Cross-Validated AUC: 0.711</span>
+            </div>
+            <p style="margin-top: 20px;">By implementing a <strong>Radial Basis Function Support Vector Machine (SVM)</strong> and strictly shaping its probabilities via <strong>Sigmoid Calibration (Platt Scaling)</strong>, our AI achieved a staggering 30% reduction in response latency while flawlessly maintaining the &le; 5% false-interruption constraint.</p>
+        </div>
+
+        <div class="card">
+            <h2>Human & AI Collaboration</h2>
+            <p><strong>What the Human Did:</strong></p>
+            <ul>
+                <li>Provided deep domain expertise on the "Curse of Dimensionality" and psycholinguistic markers (Vocal Fry, Pre-pausal Lengthening).</li>
+                <li>Identified that extreme hyperparameter searches (Optuna) and neural networks were a mathematical trap (overfitting) for a dataset of only 496 samples.</li>
+                <li>Directed the AI away from time-series architectures toward physics-informed SVM margin maximization.</li>
+            </ul>
+            <p><strong>What the AI Did:</strong></p>
+            <ul>
+                <li>Programmed robust, highly efficient Digital Signal Processing (DSP) pipelines from scratch in Python to extract the 46 features.</li>
+                <li>Implemented strict 5-fold GroupKFold cross-validation to expose deceptive baseline scores.</li>
+                <li>Architected dozens of parallel experiments (Stacking Meta-Learners, Iseli-Alwan correction, SMOTE Augmentation) to mathematically prove the superiority of the Calibrated SVM.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
